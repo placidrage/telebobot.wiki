@@ -1,0 +1,24 @@
+
+
+=======
+Roadmap
+=======
+
+------------------------------------------------------------------------------
+MIlestone 0.1
+------------------------------------------------------------------------------
+
+- Monovision with an off-the-shelf webcam,
+- obstacle avoidance using an ultrasonic array,
+- driving and navigation using a demo mode,
+- face recognition using computer vision algorithms.
+
+
+------------------------------------------------------------------------------
+Milestone 0.2
+------------------------------------------------------------------------------
+
+- Stereovision using two off-the-shelf webcams,
+- Speech recognition,
+- Autonomous driving using obstacle avoidance and maybe inertial navigation,
+- face recognition with greeting using an AI dataset.

@@ -1,0 +1,25 @@
+
+
+============
+Interactions 
+============
+
+------------------------------------------------------------------------------
+Face recognition
+------------------------------------------------------------------------------
+
+(Add documentation for the face recognition abilities implemented)
+
+
+------------------------------------------------------------------------------
+Speech Synthesis
+------------------------------------------------------------------------------
+
+(Add documentation for the speech synthesis abilities implemented)
+
+
+------------------------------------------------------------------------------
+Speech recognition
+------------------------------------------------------------------------------
+
+(Add documentation for the speech recognition abilities implemented)

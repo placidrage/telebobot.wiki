@@ -1,1 +1,17 @@
+
+
+=========
+TeleBobot
+=========
+
 Welcome to the telebobot wiki!
+
+----
+
+[[Setup|1-setup.rest]]
+[[Navigation|2-navigation.rest]]
+[[Interactions|3-interactions.rest]]
+
+----
+
+[[Roadmap|roadmap.rest]]
